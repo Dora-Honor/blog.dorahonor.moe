@@ -55,8 +55,8 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  fas fa-house: https://dorahonor.moe || Home # || '#ff6f61'
-  # fas fa-link: https://home.dorahonor.moe || 引导页 # || '#6f42c1'
+  fas fa-house: https://dorahonor.moe/ || Home # || '#ff6f61'
+  # fas fa-link: https://home.dorahonor.moe/ || 引导页 # || '#6f42c1'
   fab fa-github: https://github.com/Dora-Honor || Github # || '#24292e'
   fas fa-rss: /atom.xml || Feed # || '#ff6600'
   # fab fa-git-alt: https://github.com/Dora-Honor/blog.dorahonor.moe || 源代码 Source Code || '#f05030'
@@ -236,7 +236,7 @@ toc:
 post_copyright:
   enable: true
   decode: true
-  author_href: https://dorahonor.moe
+  author_href: https://dorahonor.moe/
   license: CC BY-NC-SA 4.0
   license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
@@ -319,19 +319,19 @@ footer:
         - title: 其他项目
           item:
             - title: docsify 旧站点
-              url: https://docsify.dorahonor.moe
+              url: https://docsify.dorahonor.moe/
             - title: 领导力项目（日语）
-              url: https://leadership.dorahonor.moe
+              url: https://leadership.dorahonor.moe/
             - title: VPTH 博客
-              url: https://vpthblog.dorahonor.moe
+              url: https://vpthblog.dorahonor.moe/
             - title: VPTH 文档
-              url: https://vpthdocs.dorahonor.moe
+              url: https://vpthdocs.dorahonor.moe/
             - title: Hexo NexT 博客
-              url: https://hexonext.dorahonor.moe
+              url: https://hexonext.dorahonor.moe/
             - title: Hugo Stack 博客
-              url: https://hugo.dorahonor.moe
+              url: https://hugo.dorahonor.moe/
             - title: Hugo Blowfish 博客
-              url: https://hugo2.dorahonor.moe
+              url: https://hugo2.dorahonor.moe/
     - content:
         - title: 联系方式
           item:
