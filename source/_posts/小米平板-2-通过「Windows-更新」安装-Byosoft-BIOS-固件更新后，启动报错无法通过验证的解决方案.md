@@ -27,23 +27,23 @@ updated: 2026-10-20 17:14:18
 
 通过 OTG 连接你的键盘，启动或重启平板，在出现 logo 前狂按 F2 进入 BIOS 设置。
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683129.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683129.webp)
 
 进入 `Device Manager` - `System Setup` - `Boot`，将 `Secure Boot` 项改为 `Disable`。
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683160.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683160.webp)
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683179.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683179.webp)
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683246.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683246.webp)
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683234.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683234.webp)
 
 按 F10 保存设置，回到主界面，导航到 `Continue` 项进入。此时会出现蓝底白字的已更改设置提示，按回车即可。
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683216.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683216.webp)
 
-![](https://img.dorahonor.me/2026/10/20/182042_1792487683198.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_1792487683198.webp)
 
 ### 解密设备
 
@@ -61,11 +61,11 @@ Windows 启动时，会提示你解锁 BitLocker。
 
 进入桌面后，按 `Win` + `i` 进入 Windows 设置，选择【更新和安全】项。
 
-![](https://img.dorahonor.me/2026/10/20/182042_2026-10-20_175737.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_2026-10-20_175737.webp)
 
 在左侧找到并单击进入【设备加密】项，单击【关闭】进行解密，注意解密需要一段时间。（我这是已经解密的）
 
-![](https://img.dorahonor.me/2026/10/20/182042_2026-10-20_020651.webp)
+![](https://img.dorahonor.moe/2026/10/20/182042_2026-10-20_020651.webp)
 
 ### 恢复安全启动，（可选）重新加密
 
