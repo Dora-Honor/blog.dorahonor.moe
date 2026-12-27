@@ -1240,6 +1240,9 @@ inject:
     # - <link rel="stylesheet" href="/xxx.css">
     - <link rel="stylesheet" href="/css/iconfont.css">
     - <link rel="stylesheet" href="/css/obsidian.css">
+    - meta(http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate")
+    - meta(http-equiv="Pragma" content="no-cache")
+    - meta(http-equiv="Expires" content="0")
     # - <link rel="stylesheet" href="/css/callout_blocks.css">
     # - <link rel="stylesheet" href="/css/custom.css">
   bottom:
@@ -1257,7 +1260,7 @@ CDN:
   third_party_provider: jsdelivr
 
   # Add version number to url, true or false
-  version: false
+  version: true
 
   # Custom format
   # For example: https://cdn.staticfile.org/${cdnjs_name}/${version}/${min_cdnjs_file}
