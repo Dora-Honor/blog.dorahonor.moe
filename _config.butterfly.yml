@@ -55,11 +55,11 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  fas fa-house: https://dorahonor.me || Home # || '#ff6f61'
-  # fas fa-link: https://home.dorahonor.me || 引导页 # || '#6f42c1'
+  fas fa-house: https://dorahonor.moe || Home # || '#ff6f61'
+  # fas fa-link: https://home.dorahonor.moe || 引导页 # || '#6f42c1'
   fab fa-github: https://github.com/Dora-Honor || Github # || '#24292e'
   fas fa-rss: /atom.xml || Feed # || '#ff6600'
-  # fab fa-git-alt: https://github.com/Dora-Honor/blog.dorahonor.me || 源代码 Source Code || '#f05030'
+  # fab fa-git-alt: https://github.com/Dora-Honor/blog.dorahonor.moe || 源代码 Source Code || '#f05030'
   fas fa-envelope: mailto:dorahonor903@163.com || Email # || '#4a7dbe'
   fab fa-google: mailto:dorahonor@gmail.com || Gmail # || '#4285f4'
   fab fa-microsoft: mailto:dorahonor903@outlook.com || Outlook # || '#0078d4'
@@ -236,7 +236,7 @@ toc:
 post_copyright:
   enable: true
   decode: true
-  author_href: https://dorahonor.me
+  author_href: https://dorahonor.moe
   license: CC BY-NC-SA 4.0
   license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
@@ -258,7 +258,7 @@ post_edit:
   enable: true
   # url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/
   # For example: https://github.com/jerryc127/butterfly.js.org/edit/main/source/
-  url: https://github.com/Dora-Honor/blog.dorahonor.me/edit/main/source/
+  url: https://github.com/Dora-Honor/blog.dorahonor.moe/edit/main/source/
 
 # Related Articles
 related_post:
@@ -319,19 +319,19 @@ footer:
         - title: 其他项目
           item:
             - title: docsify 旧站点
-              url: https://docsify.dorahonor.me
+              url: https://docsify.dorahonor.moe
             - title: 领导力项目（日语）
-              url: https://leadership.dorahonor.me
+              url: https://leadership.dorahonor.moe
             - title: VPTH 博客
-              url: https://vpthblog.dorahonor.me
+              url: https://vpthblog.dorahonor.moe
             - title: VPTH 文档
-              url: https://vpthdocs.dorahonor.me
+              url: https://vpthdocs.dorahonor.moe
             - title: Hexo NexT 博客
-              url: https://hexonext.dorahonor.me
+              url: https://hexonext.dorahonor.moe
             - title: Hugo Stack 博客
-              url: https://hugo.dorahonor.me
+              url: https://hugo.dorahonor.moe
             - title: Hugo Blowfish 博客
-              url: https://hugo2.dorahonor.me
+              url: https://hugo2.dorahonor.moe
     - content:
         - title: 联系方式
           item:
@@ -393,7 +393,7 @@ footer:
             - title: Butterfly 主题
               url: https://butterfly.js.org/
             - title: 源代码
-              url: https://github.com/Dora-Honor/blog.dorahonor.me
+              url: https://github.com/Dora-Honor/blog.dorahonor.moe
             - title: GitHub
               url: https://github.com/Dora-Honor
             - title: Gitee
@@ -432,16 +432,16 @@ aside:
       enable: true
       icon: fab fa-github
       text: GitHub 源代码仓库
-      link: https://github.com/Dora-Honor/blog.dorahonor.me
+      link: https://github.com/Dora-Honor/blog.dorahonor.moe
   card_announcement:
     enable: true
     content: |
       <p>欢迎来到我的博客！</p>
       <p>第一次来的朋友，请先阅读 <a href="/privacy/>" target="_blank">隐私政策</a> 和 <a href="/rules/" target="_blank">社区规则</a>。</p>
       <p>目前已创建 <a href="https://t.me/dora_honor_blog" target="_blank">Telegram 频道</a>。后续如有博文更新，将会在频道中同步链接。</p>
-      <p><a href="https://t.me/dora_honor_blog" target="_blank"><img src="https://img.dorahonor.me/2026/07/14/231827_Telegram_Channel.webp" alt="Telegram 频道" width="100%"></a></p>
+      <p><a href="https://t.me/dora_honor_blog" target="_blank"><img src="https://img.dorahonor.moe/2026/07/14/231827_Telegram_Channel.webp" alt="Telegram 频道" width="100%"></a></p>
       <p>也可以加入 <a href="https://qm.qq.com/q/E2OeLPpofS" target="_blank">我的咖啡馆</a> 闲聊！群号 <a href="https://qm.qq.com/q/E2OeLPpofS" target="_blank">967052586</a></p>
-      <p><a href="https://qm.qq.com/q/E2OeLPpofS" target="_blank"><img src="https://img.dorahonor.me/2026/07/14/231827_QQ_Group.webp" alt="QQ 群" width="100%"></a></p>
+      <p><a href="https://qm.qq.com/q/E2OeLPpofS" target="_blank"><img src="https://img.dorahonor.moe/2026/07/14/231827_QQ_Group.webp" alt="QQ 群" width="100%"></a></p>
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -732,9 +732,9 @@ valine:
 # Waline - A simple comment system with backend support fork from Valine
 # https://waline.js.org/
 waline:
-  serverURL: https://comment.dorahonor.me/
-  # serverURL1: https://comment.dorahonor.me/
-    # UI: https://comment.dorahonor.me/ui
+  serverURL: https://comment.dorahonor.moe/
+  # serverURL1: https://comment.dorahonor.moe/
+    # UI: https://comment.dorahonor.moe/ui
   bg: /img/background/citlali.webp
   # Use Waline pageview count as the page view count
   pageview: true
