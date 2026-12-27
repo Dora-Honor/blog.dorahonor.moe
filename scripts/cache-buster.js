@@ -42,5 +42,19 @@ hexo.extend.filter.register("after_render:html", function (str, data) {
     }
   );
 
+  // 支持图片资源版本控制
+  str = str.replace(
+    /(<img[^>]*src=["']?)([^"'?]+\.(png|jpg|jpeg|gif|webp))(\?[^"']*)?["']/g,
+    (match, prefix, url, ext, query) => {
+      if (url.includes("cdn.") || url.includes("://") || url.startsWith("http")) {
+        return match;
+      }
+      if (query && query.includes("v=")) {
+        return match;
+      }
+      return `${prefix}${url}?v=${timestamp}"`;
+    }
+  );
+
   return str;
 });
