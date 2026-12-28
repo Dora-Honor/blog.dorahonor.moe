@@ -30,9 +30,9 @@ flink_url: https://assets.dorahonor.moe/json/link.json
 ### 本站信息
 
 - **博客名称**：mskk 的个人博客[^1]
-- **博客地址**：https://blog.dorahonor.me
+- **博客地址**：https://blog.dorahonor.moe/
 - **简介**：大家我都喜欢哦
-- **Logo**: https://blog.dorahonor.me/img/background/logo.png
+- **Logo**: https://blog.dorahonor.moe/img/background/logo.png
 
 [^1]: 中英文之间无论是否留空格均可。推荐你留空格。
 
